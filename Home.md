@@ -41,4 +41,19 @@ Next install the **Adafruit Zero DMA Library**
 
 ![AdruinoLibraries4](https://user-images.githubusercontent.com/15841740/136676548-e609f8fa-fa98-4c17-b7ff-7289e6327784.png)
 
+# Hello World
+
+Open the Arduino IDE and create a new sketch
+
+Add the following code at the top of the file:
+
+`#include "PixelGrid.h`
+
+In the setup function, add the following code:
+
+`PixelGrid.setup()`
+
+In the loop function, add the following:
+
+`PixelGrid.loop()`
 
