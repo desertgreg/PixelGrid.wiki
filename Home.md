@@ -1,7 +1,6 @@
 Welcome to the PixelGrid wiki!
 
-Step 1 - Installation and Inital Setup
+1) [Initial Setup](https://github.com/desertgreg/PixelGrid/wiki/Initial-Setup)
 
-
-Step 2 - Hello World
+2) 
 
