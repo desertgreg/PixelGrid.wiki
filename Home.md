@@ -12,5 +12,8 @@ In the setup function, add the following code:
 
 In the loop function, add the following:
 
-`PixelGrid.update()`
+`
+PixelGrid.setPixel(6,6,PGCOLOR(10,10,10));
+PixelGrid.update()
+`
 
