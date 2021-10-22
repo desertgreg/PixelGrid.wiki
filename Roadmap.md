@@ -6,8 +6,7 @@
 # Graphics Engine
 * Implement state system for blend mode
 * How should we handle brightness?
-  * Images expected in 0-255 pixels but scaled down during drawing?
-  * Images expected to be pre-downscaled? (existing images are this way)
+  * Want to be able to create images at normal brightness so we will dim during drawing
   * Allow over-brightening? (e.g. a bunch of additive particles can add up)
 * Fonts? (probably not)
 * 3 pixel wide Number font
