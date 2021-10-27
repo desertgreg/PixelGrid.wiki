@@ -9,10 +9,12 @@
   * Want to be able to create images at normal brightness so we will dim during drawing
   * Allow over-brightening? (e.g. a bunch of additive particles can add up)
 * 3 pixel wide Number font (hex)
+* 16bit (4:4:4:4) color format images
 
 # Sound Engine
-* 2 or 4 sound channels (mixing)
+* 2 (or 4?) sound channels (mixing)
 * Support 8kHz, 16kHz?  Probably not, 4kHz seems good enough.
 * Volume control when you play a sound
+* Frequency control when playing a sound (speed up or down)
 * Looping sounds (music loop)
 * Fade in/fade out per sound channel (so you can stop music)
